@@ -1,0 +1,10 @@
+issue,rule_applied,rows_affected
+Missing or non-numeric movie_id,Removed rows without a valid numeric movie_id.,0
+Verified movie_id alignment with credits table,Checked movie_id overlap between tmdb_5000_movies.csv and tmdb_5000_credits.csv (4803 matched).,4803
+Duplicate movie_id records,Kept first occurrence per movie_id and removed duplicate rows.,0
+Invalid or unparseable release_date,Set invalid dates to NaT while keeping the movie record.,0
+Out-of-range release_year,Set release_year outside 1888-2026 to NaN without dropping row.,0
+Missing or zero budget,Set missing/non-positive budget to NaN and tracked via is_valid_financial.,1037
+Zero or missing revenue,Set zero/missing/non-positive revenue to NaN and tracked via is_valid_financial.,1427
+Out-of-range rating score,Set rating values outside 0-10 to NaN without dropping row.,0
+Multiple genres per movie,Split multi-genre values into bridge_movie_genre rows mapped to dim_genre.,3875
