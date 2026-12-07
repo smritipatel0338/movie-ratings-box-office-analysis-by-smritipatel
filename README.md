@@ -21,8 +21,8 @@ An end-to-end data analytics pipeline exploring box-office profitability, audien
 ![POWER BI DASHBOARD ](powerbi_dashboard.png)
 ![POWER BI data model ](powerbi_datamodel.png)
 ![sql row count ](sql_row_counts.png)
-![sql view preview ](sql_view_preview.png)
-![sql view preview part 2](sql_view_previews.png)
+![sql view preview ](sql_views_preview.png)
+![sql view preview part 2](sql_views_previews1.png)
 
 ---
 
