@@ -18,11 +18,6 @@ An end-to-end data analytics pipeline exploring box-office profitability, audien
 3. **Interactive Reporting (`dashboard/` & `assets/`):** Modeled the star schema in Power BI with bidirectional bridge filtering, authored DAX measures to prevent multi-genre double-counting, and built an executive report.
 
 ![Star Schema Diagram](assets/star_schema_diagram.png)
-![POWER BI DASHBOARD ](powerbi_dashboard.png)
-![POWER BI data model ](powerbi_datamodel.png)
-![sql row count ](sql_row_counts.png)
-![sql view preview ](sql_views_preview.png)
-![sql view preview part 2](sql_views_previews1.png)
 
 ---
 
